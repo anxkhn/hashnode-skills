@@ -1,6 +1,6 @@
 # hashnode-skills
 
-[![skills.sh](https://skills.sh/b/anxkhn/hashnode-skills)](https://skills.sh/anxkhn/hashnode-skills)
+[![skills.sh](https://img.shields.io/badge/skills.sh-anxkhn%2Fhashnode--skills-000000?style=flat)](https://skills.sh/anxkhn/hashnode-skills)
 
 Agent skills for writing, optimizing, publishing, and maintaining high-ranking developer blogs on Hashnode. Built from an empirical teardown of **9,517 Hashnode posts** (Top 100 vs. 120 zero-engagement baseline, Dec 2025 to Dec 2026) and battle-tested browser publishing workflows.
 
