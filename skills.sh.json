@@ -1,0 +1,22 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Writing & Growth",
+      "description": "Research, draft, and optimize developer blog posts to rank on Hashnode, Google Search, and AI answer engines.",
+      "skills": [
+        "hashnode-blog",
+        "hashnode-viral"
+      ]
+    },
+    {
+      "title": "Publishing & Operations",
+      "description": "Publish cleanly via Hashnode's browser editor, upload CDN media, inspect analytics, and maintain live posts.",
+      "skills": [
+        "hashnode-publish",
+        "hashnode-maintain"
+      ]
+    }
+  ]
+}
